@@ -1,0 +1,15 @@
+{{define "page:title"}}Upload spreadsheets{{end}}
+
+{{define "page:meta"}}
+<meta name="page" content="home">
+{{end}}
+
+{{define "page:main"}}
+<h2>Upload a spreadsheet:</h2>
+
+<form enctype="multipart/form-data" action="/upload/sheet" method="POST">
+    <div>
+        <input class="input file-input" type="file" id="spreadsheet-file" name="spreadsheet-upload-file" multiple>
+        <input type="submit">
+</form>
+{{end}}
